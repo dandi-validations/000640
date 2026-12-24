@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 1017
+By severity:
+  ERROR: 678
+  INFO: 339
+By validator:
+  dandi: 339
+  pynwb: 339
+  nwbinspector: 339
+By standard:
+  N/A: 678
+  DANDI-LAYOUT: 339
